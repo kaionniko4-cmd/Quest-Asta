@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Teka-Teki Luar Angkasa</title>
+
+  <!-- 🔥 FULL HP -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Font Pixel -->
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: 'Press Start 2P', cursive;
+      color: white;
+      background: radial-gradient(circle at top, #0b0f2a, #000);
+
+      min-height: 100vh;
+      overflow-x: hidden;
+      overflow-y: auto;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 600px;
+    }
+
+    h1 {
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 10px;
+      line-height: 1.5;
+      margin: 10px auto;
+      text-align: justify;
+    }
+
+    .highlight {
+      color: #ffd700;
+      text-shadow: 0 0 6px #ffd700;
+    }
+
+    /* ⭐ BINTANG */
+    .stars::before, .stars::after {
+      content: "";
+      position: absolute;
+      width: 2px;
+      height: 2px;
+      background: white;
+      box-shadow:
+        50px 100px white,
+        150px 200px white,
+        250px 50px white,
+        350px 300px white,
+        450px 150px white,
+        550px 250px white,
+        650px 100px white,
+        750px 200px white,
+        850px 50px white;
+      animation: blink 2s infinite alternate;
+    }
+
+    .stars::after {
+      animation-delay: 1s;
+    }
+
+    @keyframes blink {
+      from { opacity: 0.2; }
+      to { opacity: 1; }
+    }
+
+    /* 🚀 ROKET FINAL */
+/* 🚀 ROKET GERAK + ZIGZAG (COMPATIBLE HP) */
+.rocket {
+  position: absolute;
+  width: 100px;
+  left: -120px;
+  top: 75%;
+  animation: fly 8s linear infinite;
+}
+@keyframes fly {
+  0% {
+    transform: translate(0, 0) rotate(15deg);
+  }
+
+  25% {
+    transform: translate(300px, 20px) rotate(100deg); /* naik = moncong ke atas */
+  }
+
+  50% {
+    transform: translate(600px, 0px) rotate(60deg);
+  }
+
+  75% {
+    transform: translate(900px, 30px) rotate(100deg); /* naik lagi */
+  }
+
+  100% {
+    transform: translate(1200px, 10px) rotate(65deg);
+  }
+}
+
+    /* 🌙 BULAN */
+    .moon {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      width: 150px;
+      filter: drop-shadow(0 0 10px white);
+    }
+
+    /*ASTRONAUT */
+    .astro {
+      position: absolute;
+      top: 150px;
+      left: 5%;
+      width: 100px;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0px); }
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<img src="bulan.png" class="moon">
+<img src="astronot.png" class="astro">
+<img src="roket.png" class="rocket">
+
+<div class="container">
+  <h1 class="highlight"> SELAMAT </h1>
+
+  <p>
+    Selamat, kamu berhasil memecahkan <span class="highlight">link rusak</span>!
+  </p>
+
+  <p>
+    Sekarang jawablah teka-teki berikut:
+  </p>
+
+  <p>
+    “Aku merupakan suatu sistem galaksi yang menjadi tempat keberadaan Tata Surya, namaku berasal dari istilah yang menggambarkan cahaya putih menyerupai tumpahan di langit malam, dan aku terlihat sebagai pita bercahaya dari Bumi. Aku adalah?”
+  </p>
+
+  <p>
+    Screenshot halaman ini dan cari gambar sebagai jawabannya.
+  </p>
+
+  <p>
+    Setelah itu dobrak <span class="highlight">RC Kaionn</span> untuk cek jawabanmu.
+  </p>
+
+  <p class="highlight">🚀 Semangat!</p>
+</div>
+
+</body>
+</html>
